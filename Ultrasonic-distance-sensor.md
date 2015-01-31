@@ -6,7 +6,7 @@ Figure 1 shows and image of the device.
 ![Figure 1: Image of the US sensor.](http://i00.i.aliimg.com/wsphoto/v0/909478682_1/US-020-Ultrasonic-Module-Distance-Measuring-Transducer-Sensor-DC-5V-Measured-7M-2PCS-LOT.jpg)
 
 ## Connection
-The US sensor has four different pins, labelled VCC, Trig, Echo, and GND. Communication with the Arduino is performed by the I2C protocol. The 5 VDC supply voltage is connected to the VCC pin, and the ground to the GND pin. The Trig and Echo pins are connected to XXX inputs on the Arduino.
+The US sensor has four different pins, labelled VCC, Trig, Echo, and GND. Communication with the Arduino is performed by the I2C protocol. The 5 VDC supply voltage is connected to the VCC pin, and the ground to the GND pin. The Trig and Echo pins are connected to digital inputs on the Arduino.
 
 ## Example code
 The Arduino file us20_distance.ino is set up to calculate the distance from the US sensor, and display a green, yellow or red LED, depending on the distance from the sensor to the object.
