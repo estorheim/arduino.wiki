@@ -1,14 +1,13 @@
-# Ultrasonic distance sensor
-## Overview
+### Overview
 The US-020 ultrasonic (US) distance sensor consists of a transmitter/receiver transducer (T and R) pair which operates in pulse-echo mode. The distance is calculated from the transit time as d = ct. According to the documentation, an 8-cycle 40 kHz square wave with a 5 V peak voltage is transmitted by the transmitting transducer. The operating voltage of the device is 5 VDC, and the stated working range is from 2 cm to 7 m, with an accuracy of 3 cm.
 
 Figure 1 shows and image of the device.
 ![Figure 1: Image of the US sensor.](http://i00.i.aliimg.com/wsphoto/v0/909478682_1/US-020-Ultrasonic-Module-Distance-Measuring-Transducer-Sensor-DC-5V-Measured-7M-2PCS-LOT.jpg)
 
-## Connection
+### Connection
 The US sensor has four different pins, labelled VCC, Trig, Echo, and GND. Communication with the Arduino is performed by the I2C protocol. The 5 VDC supply voltage is connected to the VCC pin, and the ground to the GND pin. The Trig and Echo pins are connected to digital inputs on the Arduino.
 
-## Example code
+### Example code
 The Arduino file us20_distance.ino is set up to calculate the distance from the US sensor, and display a green, yellow or red LED, depending on the distance from the sensor to the object.
 
 ```
