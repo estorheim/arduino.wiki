@@ -1,8 +1,7 @@
 ### Overview
 The US-020 ultrasonic (US) distance sensor consists of a transmitter/receiver transducer (T and R) pair which operates in pulse-echo mode. The distance is calculated from the transit time as d = ct. According to the documentation, an 8-cycle 40 kHz square wave with a 5 V peak voltage is transmitted by the transmitting transducer. The operating voltage of the device is 5 VDC, and the stated working range is from 2 cm to 7 m, with an accuracy of 3 cm.
 
-Figure 1 shows and image of the device.
-
+Figure 1 shows an image of the device.
 ![Figure 1: Image of the US-020 US sensor.](http://i00.i.aliimg.com/wsphoto/v0/909478682_1/US-020-Ultrasonic-Module-Distance-Measuring-Transducer-Sensor-DC-5V-Measured-7M-2PCS-LOT.jpg)
 
 ### Connection
