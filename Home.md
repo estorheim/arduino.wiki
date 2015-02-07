@@ -1,1 +1,1 @@
-Welcome to the arduino wiki!
+Use the menu on the right hand side to navigate the different pages.
