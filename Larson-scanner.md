@@ -9,7 +9,9 @@ The present code is used to create a Larson scanner (c.f. the Cylon sweep from B
 * Prototyping board
 
 ### Setup
-Connect the 10 LED's to digital pins 2 through 12 on the Arduino. Upload the code to the Arduino and watch the magic happen.
+Connect the 10 LED's to digital pins 2 through 12 on the Arduino. Upload the code to the Arduino and watch the magic happen. Figure 1 shows an example of the wiring for the Larson scanner.
+
+![](https://github.com/estorheim/arduino/blob/master/Larsonscanner_schematic_bb.png)
 
 ### Code
 The outline of the software is as follows: Two different matrices are used to represent the path from right to left, and from left to right, respectively.
