@@ -1,6 +1,8 @@
 ### Overview
 An MPL115A2 pressure/temperature (PT) sensor records the temperature (in degree C) and the barometric pressure (in hPa), and writes the output to the serial port. This can in turn be recorded by e.g. a Raspberry Pi, and stored to file, published to the web, etc. The PT sensor uses the I2C protocol to transfer the data to the Arduino.
 
+Note that this is a low-cost sensor, with a pressure resolution of 1.5 hPa (no stated accuracy). This is primarily intended as a pressure sensor, and there is no information regarding the temperature probe, such as the accuracy or resolution.
+
 ### Equipment
 * Arduino (Uno, Nano, etc.)
 * MPL115A2 pressure/temperature sensor ([Adafruit product data](http://www.adafruit.com/product/992))
