@@ -12,6 +12,8 @@ Figure 1 shows a picture of the PT sensor.
 ![](http://www.adafruit.com/images/1200x900/992-00.jpg)
 **Figure 1:** Picture of the Adafruit MPL115A2 PT sensor.
 
+Connect the VDD pin to the 5 V voltage pin, the GND to the ground pin, SCL to the I2C clock (analog 5), and SDA to I2C data (analog 4).
+
 ### Setup
 
 The following libraries are required: 
