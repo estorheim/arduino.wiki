@@ -4,8 +4,20 @@ The US-020 ultrasonic (US) distance sensor consists of a transmitter/receiver tr
 Figure 1 shows an image of the device.
 ![Figure 1: Image of the US-020 US sensor.](http://i00.i.aliimg.com/wsphoto/v0/909478682_1/US-020-Ultrasonic-Module-Distance-Measuring-Transducer-Sensor-DC-5V-Measured-7M-2PCS-LOT.jpg)
 
-### Connection
+### Equipment
+* Arduino (Uno, Nano, etc.)
+* US020 ultrasonic distance sensor
+* 3x LED
+* 3x 470 Ohm current limiting resistors
+* Prototyping board
+
+### Setup
 The US sensor has four different pins, labelled VCC, Trig, Echo, and GND. Communication with the Arduino is performed by the I2C protocol. The 5 VDC supply voltage is connected to the VCC pin, and the ground to the GND pin. The Trig and Echo pins are connected to digital inputs on the Arduino.
+
+Figure 2 shows an illustration of a wiring schematic for the distance sensor circuit.
+
+![](https://github.com/estorheim/arduino/blob/master/arduino_distancesensor_schematic_bb.png)
+**Figure 2:** Schematic for the US distance sensor.
 
 ### Example code
 The Arduino file US020_example_threshold.ino is set up to calculate the distance from the US sensor, and display a green, yellow or red LED, depending on the distance from the sensor to the object.
